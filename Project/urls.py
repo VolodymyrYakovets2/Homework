@@ -22,7 +22,6 @@ user.user.add_url_rule(
     view_func = user.logout
 
 )
-
 shop.shop.add_url_rule(
     rule ="/shop",
     view_func = shop.render_shop,
@@ -36,4 +35,13 @@ shop.shop.add_url_rule(
 shop.shop.add_url_rule(
     rule ="/buy",
     view_func = shop.add_product_id_cookies
+)
+shop.shop.add_url_rule(
+    rule ="/shop/filter",
+    view_func = shop.filter,
+    methods = ['GET','POST']
+)
+cart.cart.add_url_rule( 
+    rule ="/sum_products", 
+    view_func = cart.sum_products 
 )

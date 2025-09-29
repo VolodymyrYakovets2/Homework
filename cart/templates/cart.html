@@ -9,7 +9,9 @@
 {% endblock %}
 
 {% block content %}
-    <h1>Cart page</h1>
+    <form action="/sum_products" method="get" style="margin-top: 100px;"> 
+        <button type="submit">Shoppinglist</button>     
+    </form>
     {% if list_products %}
         {% for product, count in list_products %}
             <div class="product-{{product.id}}">
